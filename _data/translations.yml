@@ -2,8 +2,8 @@ en:
   nav_home: "Home"
   nav_about: "About"
   nav_publications: "Publications"
-  nav_colophon: "Colophon"
-  nav_philosophy: "Our philosophy"
+  nav_objects: "Objects"
+  nav_philosophy: "Philosophy"
   publications_title: "Publications"
   
   filter_all: "All"
@@ -14,10 +14,13 @@ en:
   see_all: "see all publications →"
   read_more: "read more →"
 
-  digital: "Digital edition"
-  print_digital: "Print + digital"
+  digital: "Digital edition (download)"
+  print_digital: "Print edition + Digital edition (download)"
+  support: "Choose your level of support:"
+  supportpatron: "Print edition + Digital edition (download) included. Choose your level of support:"
+  patron: "Become a Patron"
   download: "Support and download"
-  buy: "Contribute and add to cart"
+  buy: "Add to cart"
 
   newsletter_button: "sign up"
   newsletter_title: "Sign up for our newsletter"
@@ -31,17 +34,23 @@ en:
 
   contact: "Contact"
 
-  price_info: "Our pricing works like this: lorem ipsum. lorem ipsum lorem ipsum lorem ipsum"
+  price_info: "We offer sliding scale pricing for all of our publications. All earnings go towards BABALAR PRESS’ present and future work. ♡"
+  isbn_info: "Softcover. 245 x 290mm. Cover – Materica Limestone (250g/m2). Book block – Пухлая (60g/m2).
+              Bookmark – Basic Cream (300g/m2). ISBN: 978-601-354-269-0"
+
+  credits: "credits"
 
   announcement: "🚧 This website is under construction — some content may be incomplete."
 
-  footer_text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+  footer_text: >-
+    The best way to follow our work is via <a href="https://www.instagram.com/babalarpress/">Instagram</a>. We would love to hear
+    from you via our <a href="mailto:info@babalarpress.com">email</a>.
 
 kz:
   nav_home: "Басты бет"
   nav_about: "Біз жайлы"
   nav_publications: "Басылымдар"
-  nav_colophon: "Колофон"
+  nav_objects: "Заттар"
   nav_philosophy: "Пәлсапамыз"
   publications_title: "Басылымдар"
 
@@ -53,10 +62,13 @@ kz:
   see_all: "толығырақ көру →"
   read_more: "ары қарай оқу →"
 
-  digital: "Цифрлық нұсқа"
-  print_digital: "Баспа + цифрлық нұсқа"
+  digital: "Цифрлық нұсқа (жүктеп алу)"
+  print_digital: "Баспа нұсқа + цифрлық нұсқа (жүктеп алу)"
+  support: "Қолдау деңгейін таңдаңыз:"
+  supportpatron: "Баспа нұсқа + цифрлық нұсқа (жүктеп алу) қамтылған. Қолдау деңгейін таңдаңыз:"
+  patron: "Патрон ретінде қолдау көрсету"
   download: "Үлесімен жүктеп алу"
-  buy: "Қолдауымен себетке салу"
+  buy: "Себетке салу"
 
   newsletter_button: "жазылу"
   newsletter_title: "Ақпараттарымызға жазылсаңыз"
@@ -70,17 +82,23 @@ kz:
 
   contact: "Бізге жазыңыз"
 
-  price_info: "Our pricing works like this: lorem ipsum."
+  price_info: "Біз барлық басылымдарымызға бағасын өзгерту шкаласын ұсынамыз. Барлық табыс BABALAR PRESS-тің қазіргі және болашақ жұмысына жұмсалады. ♡"
+  isbn_info: "Softcover. 245 x 290mm. Cover – Materica Limestone (250g/m2). Book block – Пухлая (60g/m2).
+              Bookmark – Basic Cream (300g/m2). ISBN: 978-601-354-269-0"
+  credits: "үлес қосушылар мен авторлар"
 
   announcement: "🚧 Бұл веб-сайт жасалып жатыр — кейбір мазмұн толық емес болуы мүмкін."
 
-  footer_text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+  footer_text: >-
+    Біздің жұмысымызды бақылаудың ең жақсы жолы – <a href="https://www.instagram.com/babalarpress/">Instagram</a> арқылы.
+    Сізден <a href="mailto:info@babalarpress.com">электрондық поштасы</a> арқылы хабар құана күтеміз.
+
 
 ru:
   nav_home: "Главная"
   nav_about: "О нас"
   nav_publications: "Публикации"
-  nav_colophon: "Колофон"
+  nav_objects: "Объекты"
   nav_philosophy: "Философия"
   publications_title: "Публикации"
 
@@ -92,10 +110,13 @@ ru:
   see_all: "ко всем публикациям →"
   read_more: "читать далее →"
 
-  digital: "Цифровое издание"
-  print_digital: "Печатная + цифровая версия"
+  digital: "Цифровое издание (скачать)"
+  print_digital: "Печатное издание + Цифровое издание (скачать)"
+  support: "Выберите уровень поддержки:"
+  supportpatron: "Печатное издание + Цифровое издание (скачать) включены. Выберите уровень поддержки:"
+  patron: "Станьте патроном"
   download: "Внести вклад и скачать"
-  buy: "Поддержать и добавить в корзину"
+  buy: "Добавить в корзину"
 
   newsletter_button: "подписаться"
   newsletter_title: "Подписывайтесь на нашу рассылку"
@@ -109,8 +130,13 @@ ru:
 
   contact: "Связаться"
 
-  price_info: "Our pricing works like this: lorem ipsum."
+  price_info: "Мы предлагаем гибкую систему ценообразования (sliding scale pricing) для всех наших публикаций. Все вырученные средства идут на текущую и будущую работу BABALAR PRESS. ♡"
+  isbn_info: "Softcover. 245 x 290mm. Cover – Materica Limestone (250g/m2). Book block – Пухлая (60g/m2).
+              Bookmark – Basic Cream (300g/m2). ISBN: 978-601-354-269-0"
+  credits: "авторы и соучастницы/-ки"
 
   announcement: "🚧 Этот сайт находится в стадии разработки — часть контента может быть неполной."
 
-  footer_text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+  footer_text: >-
+    Лучший способ следить за нашей работой – это <a href="https://www.instagram.com/babalarpress/">Instagram</a>.
+    Будем рады слышать от вас на нашей <a href="mailto:info@babalarpress.com">почте</a>.

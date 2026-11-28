@@ -52,6 +52,10 @@ document.addEventListener("DOMContentLoaded", function () {
         product.click();
       }
     });
+
+    const first = list.querySelector(".price-option");
+    if (first) first.classList.add("selected");
+    
   });
 
 });

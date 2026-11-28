@@ -1,25 +1,43 @@
-<section class="publications">
-    <div class="publications-grid">
-    {% assign pubs = site.publications | where: "lang", page.lang | sort: "date" | reverse %}
-    {% for pub in pubs limit: 3 %}
-      <a href="{{ pub.url }}" class="publication-card" data-status="{{ pub.status }}">
-            <div class="pub-thumb">
-                <img src="{{ pub.images[0].src | relative_url }}" alt="{{ pub.images[0].alt | default: pub.title }}">
-                <div class="pub-hover-title">
-                <span>{{ pub.title }}</span>
-                </div>
-                
-            </div>
-            <span class="status-badge status-{{ pub.status }}">
-            {% case pub.status %}
-                {% when "current" %}{{ site.data.translations[page.lang].filter_current }}
-                {% when "upcoming" %}{{ site.data.translations[page.lang].filter_upcoming }}
-                {% when "past" %}{{ site.data.translations[page.lang].filter_past }}
-            {% endcase %}
-            </span>
-            </a>
-    {% endfor %}
-  </div>
-  
+{% assign pubs = site.publications | where: "lang", page.lang %}
+{% assign latest_pub = pubs | where: "status", "current" | sort: "date" | reverse | first %}
+{% unless latest_pub %}
+  {% assign latest_pub = pubs | where: "status", "past" | sort: "date" | reverse | first %}
+{% endunless %}
+
+{% assign objs = site.objects | where: "lang", page.lang %}
+{% assign latest_obj = objs | where: "status", "current" | sort: "date" | reverse | first %}
+{% unless latest_obj %}
+  {% assign latest_obj = objs | where: "status", "past" | sort: "date" | reverse | first %}
+{% endunless %}
+
+
+<section class="home-grid">
+
+  {% if latest_pub %}
+  <a href="{{ '/' | append: page.lang | append: '/publications/' | relative_url }}" class="home-card">
+    <div class="home-card-label">
+      <span>{{ site.data.translations[page.lang].nav_publications | default: "Publications" }}</span>
+    </div>
+    
+    <div class="home-card-thumb">
+      <img src="{{ latest_pub.images[0].src | relative_url }}"
+           alt="{{ latest_pub.images[0].alt | default: latest_pub.title }}">
+    </div>
+    
+  </a>
+  {% endif %}
+
+  {% if latest_obj %}
+  <a href="{{ '/' | append: page.lang | append: '/objects/' | relative_url }}" class="home-card">
+   <div class="home-card-label">
+      <span>{{ site.data.translations[page.lang].nav_objects | default: "Objects" }}</span>
+    </div> 
+    <div class="home-card-thumb">
+      <img src="{{ latest_obj.images[0].src | relative_url }}"
+           alt="{{ latest_obj.images[0].alt | default: latest_obj.title }}">
+    </div>
+    
+  </a>
+  {% endif %}
+
 </section>
-<a href="/{{ page.lang }}/publications" class="see-all-link">{{ site.data.translations[page.lang].see_all }}</a>

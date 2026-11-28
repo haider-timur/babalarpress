@@ -33,10 +33,21 @@ layout: default
           {% endif %}
         </div>
       {% endif %}
+
+      <div class="pub-isbn-info">
+        {{ site.data.translations[page.lang].isbn_info }}
+      </div>
     </div>
 
     <!-- RIGHT COLUMN: text + purchase -->
+
+
     <div class="pub-info-col">
+
+      <div class="pub-description">
+  {{ content }}
+  </div>
+      <div class="pricing">
       <div class="price-info">
         {{ site.data.translations[page.lang].price_info }}
       </div>
@@ -46,6 +57,7 @@ layout: default
         <!-- DIGITAL -->
         <section class="purchase-option purchase-digital">
           <h2>{{ site.data.translations[page.lang].digital }}</h2>
+          <p>{{ site.data.translations[page.lang].support }}</p>
 
           <div class="price-list" data-target="digital-price">
                 {% for price in page.snipcart.digital.prices %}
@@ -53,11 +65,12 @@ layout: default
                     ${{ price }}
                     </button>
                 {% endfor %}
-                </div>
-
-          <button type="button" id="digital-buy-button" class="purchase-button" data-selected-price="{{ page.snipcart.digital.prices | first }}">
-            {{ site.data.translations[page.lang].download }}
+                  <button type="button" id="digital-buy-button" class="purchase-button" data-selected-price="{{ page.snipcart.digital.prices | first }}">
+            {{ site.data.translations[page.lang].buy }}
           </button>
+        </div>
+
+        
 
           <div id="digital-snipcart-products" style="display:none;">
             {% for price in page.snipcart.digital.prices %}
@@ -81,6 +94,7 @@ layout: default
         <!-- PRINT + DIGITAL -->
         <section class="purchase-option purchase-print">
           <h2>{{ site.data.translations[page.lang].print_digital }}</h2>
+          <p>{{ site.data.translations[page.lang].support }}</p>
 
           <div class="price-list" data-target="print-price">
             {% for price in page.snipcart.print.prices %}
@@ -88,11 +102,12 @@ layout: default
                 ${{ price }}
                 </button>
             {% endfor %}
-            </div>
-
-          <button type="button" id="print-buy-button" class="purchase-button" data-selected-price="{{ page.snipcart.print.prices | first }}">
+             <button type="button" id="print-buy-button" class="purchase-button" data-selected-price="{{ page.snipcart.print.prices | first }}">
             {{ site.data.translations[page.lang].buy }}
           </button>
+        </div>
+
+         
 
           <div id="print-snipcart-products" style="display:none;">
             {% for price in page.snipcart.print.prices %}
@@ -113,14 +128,50 @@ layout: default
           </div>
         </section>
 
+
+        <!-- PATRON -->
+        <section class="purchase-option purchase-patron">
+          <h2>{{ site.data.translations[page.lang].patron }}</h2>
+          <p>{{ site.data.translations[page.lang].supportpatron }}</p>
+
+          <div class="price-list" data-target="patron-price">
+            {% for price in page.snipcart.patron.prices %}
+                <button type="button" class="price-option" data-price="{{ price }}">
+                ${{ price }}
+                </button>
+            {% endfor %}
+            <button type="button" id="patron-buy-button" class="purchase-button" data-selected-price="{{ page.snipcart.patron.prices | first }}">
+            {{ site.data.translations[page.lang].buy }}
+          </button>
+        </div>
+
+          
+
+          <div id="patron-snipcart-products" style="display:none;">
+            {% for price in page.snipcart.patron.prices %}
+              <button
+                id="patron-product-{{ price }}"
+                class="snipcart-add-item"
+                data-item-id="{{ page.snipcart_product_id }}-{{ page.lang }}-patron-{{ price }}"
+                data-item-name="{{ page.snipcart.patron.name }}"
+                data-item-price="{{ price }}"
+                data-item-description="{{ page.snipcart.patron.description }}"
+                data-item-url="{{ page.url | absolute_url }}"
+                data-item-file-guid="{{ page.snipcart.patron.file_guid }}"
+                data-item-shippable="true"
+              >
+                {{ site.data.translations[page.lang].buy }}
+              </button>
+            {% endfor %}
+          </div>
+        </section>
+
+      </div>
       </div>
     </div>
 
   </div>
 
-  <div class="pub-description">
-  {{ content }}
-  </div>
 </article>
 
 <div class="lightbox" id="lightbox">

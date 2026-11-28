@@ -7,3 +7,7 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
+
+  objects:
+    output: true
+    permalink: /:collection/:path/
