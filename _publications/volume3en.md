@@ -2,6 +2,7 @@
 layout: publication
 lang: en
 title: "Volume 3"
+permalink: /en/publications/
 ref: volume3
 status: past
 date: 2025-03-01

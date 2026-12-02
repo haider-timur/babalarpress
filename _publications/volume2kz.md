@@ -2,6 +2,7 @@
 layout: publication
 lang: kz
 title: "Екінші басылым"
+permalink: /kz/publications/
 ref: volume2
 status: upcoming
 date: 2026-03-01

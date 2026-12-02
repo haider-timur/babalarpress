@@ -2,6 +2,7 @@
 layout: publication
 lang: ru
 title: "BABALAR, 1: Араласу с предками"
+permalink: /ru/publications/
 ref: volume1
 status: current
 date: 2026-01-01

@@ -2,6 +2,7 @@
 layout: publication
 lang: kz
 title: "BABALAR, 1: Бабалармен араласу"
+permalink: /kz/publications/
 ref: volume1
 status: current
 date: 2026-01-01

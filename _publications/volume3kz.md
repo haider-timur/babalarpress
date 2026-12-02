@@ -2,6 +2,7 @@
 layout: publication
 lang: kz
 title: "Үшінші басылым"
+permalink: /kz/publications/
 ref: volume3
 status: past
 date: 2025-03-01

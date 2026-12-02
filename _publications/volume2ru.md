@@ -2,6 +2,7 @@
 layout: publication
 lang: ru
 title: "Выпуск 2"
+permalink: /ru/publications/
 ref: volume2
 status: upcoming
 date: 2026-01-01

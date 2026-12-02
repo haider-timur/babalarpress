@@ -2,6 +2,7 @@
 layout: publication
 lang: ru
 title: "Выпуск 3"
+permalink: /ru/publications/
 ref: volume3
 status: past
 date: 2025-01-01

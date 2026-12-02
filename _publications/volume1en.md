@@ -2,6 +2,7 @@
 layout: publication
 lang: en
 title: "BABALAR, 1: Aralasuw with Ancestors"
+permalink: /en/publications/
 ref: volume1
 status: current
 date: 2026-01-01

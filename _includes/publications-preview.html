@@ -14,7 +14,7 @@
 <section class="home-grid">
 
   {% if latest_pub %}
-  <a href="{{ '/{{ page.lang }}' | append: page.lang | append: '/publications/' | relative_url }}" class="home-card">
+  <a href="{{ '/' | append: page.lang | append: '/publications/' | relative_url }}" class="home-card">
     <div class="home-card-label">
       <span>{{ site.data.translations[page.lang].nav_publications | default: "Publications" }}</span>
     </div>
@@ -28,7 +28,7 @@
   {% endif %}
 
   {% if latest_obj %}
-  <a href="{{ '/{{ page.lang }}' | append: page.lang | append: '/objects/' | relative_url }}" class="home-card">
+  <a href="{{ '/' | append: page.lang | append: '/objects/' | relative_url }}" class="home-card">
    <div class="home-card-label">
       <span>{{ site.data.translations[page.lang].nav_objects | default: "Objects" }}</span>
     </div> 

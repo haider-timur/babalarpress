@@ -2,6 +2,7 @@
 layout: publication
 lang: en
 title: "Volume 2"
+permalink: /en/publications/
 ref: volume2
 status: upcoming
 date: 2026-03-01
